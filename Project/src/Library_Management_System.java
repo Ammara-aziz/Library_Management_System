@@ -71,7 +71,7 @@ public class Library_Management_System {
         if(added){
 
             String book = Book_Name + "," + Serial_No + ",false";
-            Books.add(book);
+            Books.add(book.toLowerCase());
             boolean updated = Update_Books();
 
             if(updated){
